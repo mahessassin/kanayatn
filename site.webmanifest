@@ -1,0 +1,14 @@
+{
+  "name": "Alih Aksara Kanayatn",
+  "short_name": "Aksara Kanayatn",
+  "description": "Alih aksara Latin ke aksara Dayak Kanayatn (Orop Kanayatn) dan sebaliknya.",
+  "lang": "id",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f4",
+  "theme_color": "#1e7046",
+  "icons": [
+    { "src": "ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikon/ikon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
